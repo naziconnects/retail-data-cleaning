@@ -1,0 +1,8 @@
+check,rows,action
+Raw rows,525,Kept original unchanged
+Exact duplicate rows,25,"Removed, kept first copy"
+Invalid dates,10,Quarantined
+Missing unit_price,8,Quarantined
+Quarantined rows (unique),17,Saved in quarantine.csv
+Accepted rows,483,Saved in clean_sales.csv
+Repeated order IDs after cleanup,0,Checked

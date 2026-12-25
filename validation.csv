@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,all rows accounted for,525 = 25 + 17 + 483,Pass,Screenshot of script output
+T02,Missing or empty input,"0 accepted, 0 quarantined","0 accepted, 0 quarantined",Pass,Screenshot of script output
+T03,Constraint violation,1 row quarantined,1 row quarantined,Pass,Screenshot of script output
